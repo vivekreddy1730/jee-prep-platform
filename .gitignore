@@ -1,0 +1,47 @@
+# Dependencies & build output
+node_modules/
+.next/
+.next-prod/
+.next-check/
+.next-local-test/
+out/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+infra/.env
+APP-LOGINS.txt
+BACKUP-PASSPHRASE.txt
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Backups & archives
+project-backup-before-cleanup/
+*.gpg
+*.sql.gz
+*.sql.gz.gpg
+*.bak
+
+# Local documents / copyrighted papers / personal records
+*.pdf
+*.xlsx
+*.xls
+*.docx
+
+# Supabase & Vercel local state
+supabase/.branches/
+supabase/.temp/
+.vercel
+
+# Logs, load tests & OS noise
+loadtest/results/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,268 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Calm Academic theme tokens (RGB triplets). Default: Light. Dark and High Contrast available in Display settings. */
+:root,
+:root[data-theme="light"] {
+  --bg: 247 248 250;       /* #F7F8FA */
+  --surface: 255 255 255;  /* #FFFFFF */
+  --surface2: 241 243 246; /* #F1F3F6 */
+  --fg: 20 25 35;          /* #141923 */
+  --muted: 78 90 110;      /* #4E5A6E */
+  --line: 220 225 232;     /* #DCE1E8 */
+  --brand: 35 78 142;      /* #234E8E Indigo-Slate */
+  --brand2: 27 61 112;     /* #1B3D70 Hover */
+  --accent: 29 107 138;    /* #1D6B8A */
+  --gold: 161 92 7;        /* #A15C07 Warning / streak */
+  --ok: 22 121 76;         /* #16794C */
+  --bad: 180 35 24;        /* #B42318 */
+  --mark: 105 56 184;      /* #6938B8 */
+  --font-scale: 1;
+  --font-sans: "Plus Jakarta Sans Variable";
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: 15 20 28;          /* #0F141C */
+  --surface: 22 29 40;     /* #161D28 */
+  --surface2: 30 39 54;    /* #1E2736 */
+  --fg: 236 240 246;       /* #ECF0F6 */
+  --muted: 154 168 188;    /* #9AA8BC */
+  --line: 40 51 68;        /* #283344 */
+  --brand: 111 160 232;    /* #6FA0E8 */
+  --brand2: 140 180 240;   /* #8CB4F0 */
+  --accent: 92 184 212;
+  --gold: 234 179 8;
+  --ok: 74 202 138;
+  --bad: 240 113 103;
+  --mark: 179 146 240;
+  color-scheme: dark;
+}
+:root[data-theme="contrast"] {
+  --bg: 0 0 0;
+  --surface: 0 0 0;
+  --surface2: 20 20 20;
+  --fg: 255 255 255;
+  --muted: 255 255 255;
+  --line: 255 255 255;
+  --brand: 255 230 0;
+  --brand2: 255 230 0;
+  --accent: 0 255 255;
+  --gold: 255 230 0;
+  --ok: 0 255 120;
+  --bad: 255 90 90;
+  --mark: 255 140 255;
+  color-scheme: dark;
+}
+
+html {
+  font-size: calc(16px * var(--font-scale));
+}
+body {
+  @apply bg-bg text-fg antialiased;
+  font-family: var(--font-sans), "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  line-height: 1.55;
+  min-height: 100vh;
+}
+.tabular-nums, td.num, th.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Removed decorative neon background blobs — kept class inert for backward compatibility. */
+.aurora { display: none; }
+
+/* Unified calm accents (no neon gradients). */
+.text-grad { color: rgb(var(--fg)); }
+.bg-grad { background-color: rgb(var(--brand)); }
+.bg-grad-ok { background-color: rgb(var(--ok)); }
+.bg-grad-fire { background-color: rgb(var(--gold)); }
+:root[data-theme="contrast"] .text-grad { color: rgb(var(--brand)); }
+
+/* Flat academic card: clean 1px border, subtle neutral lift only when interactive. */
+.card {
+  position: relative;
+  border-radius: 12px;
+  background: rgb(var(--surface));
+  border: 1px solid rgb(var(--line));
+}
+:root[data-theme="contrast"] .card { background: #000; border: 1px solid #fff; }
+.card-hover { transition: border-color 0.14s ease-out, background-color 0.14s ease-out; }
+.card-hover:hover { border-color: rgb(var(--brand) / 0.55); }
+
+/* Primary button: solid Indigo-Slate with subtle hover/active feedback. */
+.btn-grad {
+  background-color: rgb(var(--brand));
+  color: #fff;
+  transition: background-color 0.14s ease-out, transform 0.1s ease-out;
+}
+.btn-grad:hover { background-color: rgb(var(--brand2)); }
+.btn-grad:active, .btn-press:active { transform: scale(0.985); }
+:root[data-theme="dark"] .btn-grad { color: #0F141C; }
+:root[data-theme="contrast"] .btn-grad { background: rgb(var(--brand)); color: #000; }
+
+/* Feedback-only page transition (no decorative looping animations). */
+.page-in { animation: pageIn 0.16s ease-out both; }
+@keyframes pageIn { from { opacity: 0.92; } to { opacity: 1; } }
+.stagger > * { animation: none; }
+.flame, .glow-pulse, .float { animation: none; }
+
+/* Skeleton shimmer for loading states */
+.skel {
+  border-radius: 10px;
+  background: rgb(var(--surface2));
+}
+
+/* Thin neutral top progress bar during navigation */
+.loadbar { position: fixed; left: 0; right: 0; top: 0; height: 2px; z-index: 60; overflow: hidden; background: rgb(var(--surface2)); }
+.loadbar::after { content: ""; position: absolute; inset: 0; width: 35%; background: rgb(var(--brand)); animation: loadbar 1s ease-in-out infinite; }
+@keyframes loadbar { from { transform: translateX(-100%); } to { transform: translateX(300%); } }
+
+/* Progress ring subtle draw-in */
+.ring-anim circle:last-of-type { transition: stroke-dasharray 0.25s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Exam screen: plain high-readability light surface, zero decorative motion. */
+.nta {
+  --bg: 247 248 250;
+  --surface: 255 255 255;
+  --surface2: 241 243 246;
+  --fg: 20 25 35;
+  --muted: 78 90 110;
+  --line: 210 216 226;
+  --brand: 35 78 142;
+  --brand2: 27 61 112;
+  --ok: 22 121 76;
+  --bad: 180 35 24;
+  --mark: 105 56 184;
+  color-scheme: light;
+  background: rgb(var(--bg));
+  color: rgb(var(--fg));
+  min-height: 100vh;
+}
+
+/* High contrast: bright brand colour needs dark text on filled buttons. */
+:root[data-theme="contrast"] .bg-brand,
+:root[data-theme="contrast"] .bg-ok,
+:root[data-theme="contrast"] .bg-mark,
+:root[data-theme="contrast"] .bg-bad {
+  color: #000 !important;
+}
+
+/* Visible focus ring for keyboard users everywhere. */
+:focus-visible {
+  outline: 2px solid rgb(var(--brand));
+  outline-offset: 2px;
+}
+
+.skip-link {
+  @apply sr-only;
+}
+.skip-link:focus {
+  @apply not-sr-only fixed left-2 top-2 z-50 rounded-md bg-surface px-4 py-2 text-fg shadow border border-line;
+}
+
+/* Rendered question text & KaTeX math readability */
+.qtext {
+  font-size: 1.02rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.qtext .katex {
+  font-size: 1.05em;
+}
+.qtext .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.4rem 0;
+  margin: 0.5rem 0;
+}
+
+/* Palette shapes: shape + colour + text, so states never rely on colour alone. */
+.pal {
+  @apply relative flex h-11 w-11 items-center justify-center text-sm font-semibold tabular-nums;
+}
+.pal-not_visited {
+  @apply rounded-md border border-line bg-surface text-fg;
+}
+.pal-not_answered {
+  @apply rounded-t-full border border-bad bg-bad text-white;
+}
+.pal-answered {
+  @apply rounded-b-full border border-ok bg-ok text-white;
+}
+.pal-marked {
+  @apply rounded-full border border-mark bg-mark text-white;
+}
+.pal-answered_marked {
+  @apply rounded-full border border-mark bg-mark text-white;
+}
+.pal-answered_marked::after {
+  content: "✓";
+  @apply absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full border-2 border-surface bg-ok text-[10px] text-white;
+}
+.pal-current {
+  box-shadow: 0 0 0 2px rgb(var(--brand));
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* ===================================================================== Performance Analysis Report
+   Unified Indigo-Slate (#234E8E) academic report; fixed light colours so printed/PDF A4 output is crisp. */
+.rpt { --navy: #234E8E; --ink: #141923; --line: #DCE1E8; --soft: #F7F8FA; --ok: #16794C; --bad: #B42318; --mute: #6B778C; --warn: #A15C07;
+  background: #fff; color: var(--ink); font-size: 13px; line-height: 1.5; padding: 20px; border-radius: 12px; border: 1px solid var(--line); }
+.rpt h1, .rpt h2, .rpt h3, .rpt p, .rpt li, .rpt td, .rpt th { color: inherit; }
+.rpt-head { background: var(--navy); color: #fff; text-align: center; padding: 14px 12px 12px; border-radius: 6px 6px 0 0; }
+.rpt-head h1 { color: #fff; font-size: 22px; font-weight: 700; letter-spacing: .03em; margin: 0; }
+.rpt-head p { color: #E2EAF5; font-size: 12.5px; letter-spacing: .04em; margin: 4px 0 0; }
+.rpt-meta { width: 100%; border-collapse: collapse; border: 1px solid var(--navy); border-top: 0; margin-bottom: 14px; }
+.rpt-meta td { border: 1px solid var(--line); padding: 6px 10px; width: 33.3%; vertical-align: top; }
+.rpt-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+@media (min-width: 768px) { .rpt-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.rpt-cards > div { border: 1px solid var(--line); border-top: 3px solid var(--navy); border-radius: 6px; padding: 10px 12px; background: #fff; }
+.rpt-cards span { display: block; font-size: 11px; font-weight: 600; letter-spacing: .04em; color: #4E5A6E; }
+.rpt-cards b { display: block; font-size: 24px; font-weight: 700; color: var(--navy); line-height: 1.2; font-variant-numeric: tabular-nums; margin-top: 2px; }
+.rpt-cards small { color: #4E5A6E; font-size: 12px; }
+.rpt-cheer { background: #F1F8F4; border: 1px solid #B7DEC8; border-radius: 8px; padding: 10px 14px; margin-bottom: 14px; font-weight: 600; color: #124E31; }
+.rpt-target { font-weight: 500; color: #141923; margin-top: 2px; }
+.rpt h2 { background: #F1F4F9; border-left: 4px solid var(--navy); color: var(--navy); font-size: 15px; font-weight: 700; padding: 6px 12px; margin: 18px 0 8px; }
+.rpt h3 { color: var(--navy); font-size: 13.5px; font-weight: 600; margin: 12px 0 6px; }
+.rpt-t { width: 100%; border-collapse: collapse; margin-bottom: 8px; }
+.rpt-t th { background: var(--navy); color: #fff; font-weight: 600; text-align: left; padding: 6px 8px; font-size: 12px; }
+.rpt-t td { border: 1px solid var(--line); padding: 6px 8px; vertical-align: top; }
+.rpt-t td.num, .rpt-t th + th { text-align: center; font-variant-numeric: tabular-nums; }
+.rpt-t tbody tr:nth-child(even) td { background: #FAFBFD; }
+.rpt-total td { background: var(--soft) !important; font-weight: 600; }
+.rpt-small { font-size: 11.5px; }
+.rpt-two { display: grid; gap: 12px; }
+@media (min-width: 900px) { .rpt-two { grid-template-columns: 1fr 1fr; } }
+.rpt-box { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin: 8px 0; }
+.rpt-box ul { list-style: disc; padding-left: 18px; } .rpt-box ol { list-style: decimal; padding-left: 18px; }
+.rpt-list li { margin-bottom: 6px; }
+.rpt-note { font-size: 11.5px; color: #4E5A6E; margin: 4px 0 8px; }
+.rpt-c { color: var(--ok); font-weight: 600; } .rpt-w { color: var(--bad); font-weight: 600; } .rpt-u { color: var(--mute); } .rpt-p { color: var(--warn); font-weight: 600; }
+.rpt-badge { display: inline-block; border-radius: 4px; padding: 1px 6px; font-size: 11px; font-weight: 600; border: 1px solid; white-space: nowrap; }
+.rpt-badge-ok { color: var(--ok); background: #EDF7F2; border-color: #A7D7BE; }
+.rpt-badge-warn { color: var(--warn); background: #FFF8E6; border-color: #EBC978; }
+.rpt-badge-bad { color: var(--bad); background: #FDF2F1; border-color: #F0B4AE; }
+.rpt .rpt-t { display: table; }
+@media (max-width: 640px) { .rpt { padding: 10px; font-size: 12px; } .rpt-t { display: block; overflow-x: auto; } .rpt-head h1 { font-size: 18px; } }
+@media print {
+  body { background: #fff !important; }
+  main { max-width: none !important; padding: 0 !important; }
+  .rpt { border: 0; padding: 0; font-size: 10.5px; }
+  .rpt-break { break-before: page; }
+  .rpt-t tr, .rpt-box, .rpt-cards > div { break-inside: avoid; }
+  .rpt-t { display: table !important; }
+  .rpt-head, .rpt-t th, .rpt h2, .rpt-cheer, .rpt-badge, .rpt-total td { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

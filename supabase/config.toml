@@ -1,0 +1,45 @@
+# Supabase CLI configuration for local development (npx supabase start).
+project_id = "jee-prep-platform"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 15
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[studio]
+enabled = true
+port = 54323
+
+[inbucket]
+enabled = true
+port = 54324
+
+[storage]
+enabled = true
+file_size_limit = "10MiB"
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000"]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+# Students are created by admins; nobody can sign up publicly.
+enable_signup = false
+minimum_password_length = 8
+
+[auth.email]
+# Must be true so GoTrue allows password sign-in for pre-created backing accounts;
+# top-level [auth] enable_signup = false still blocks all public signups.
+enable_signup = true
+enable_confirmations = false

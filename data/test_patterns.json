@@ -1,0 +1,37 @@
+{
+  "source": "Standard JEE Main & Advanced marking scheme",
+  "main": {
+    "name": "JEE Main (NTA 2025 pattern)",
+    "day": "Saturday",
+    "start": "17:45",
+    "duration_minutes": 180,
+    "max_marks": 300,
+    "per_subject": [
+      { "section": "A", "label": "Section A – Single-correct MCQ", "type": "single", "count": 20, "correct": 4, "wrong": -1 },
+      { "section": "B", "label": "Section B – Numerical value", "type": "numerical", "count": 5, "correct": 4, "wrong": -1 }
+    ]
+  },
+  "advanced": {
+    "name": "JEE Advanced – Paper 1",
+    "day": "Sunday",
+    "start": "08:30",
+    "duration_minutes": 180,
+    "max_marks": 180,
+    "per_subject": [
+      { "section": "1", "label": "Single-correct MCQ", "type": "single", "count": 4, "correct": 3, "wrong": -1 },
+      { "section": "2", "label": "One or more correct MCQ", "type": "multi", "count": 3, "correct": 4, "wrong": -2, "partial": "+3 / +2 / +1 for a partly correct choice with no wrong option" },
+      { "section": "3", "label": "Numerical value", "type": "numerical", "count": 6, "correct": 4, "wrong": 0 },
+      { "section": "4", "label": "Match the List (List-I / List-II)", "type": "matching", "count": 4, "correct": 3, "wrong": -1 }
+    ]
+  },
+  "levels": [
+    { "level": 1, "weekend": "Weekly 3", "main": [40, 50, 10], "advanced": [25, 55, 20] },
+    { "level": 2, "weekend": "Grand 1", "main": [35, 50, 15], "advanced": [20, 55, 25] },
+    { "level": 3, "weekend": "Weekly 5", "main": [30, 55, 15], "advanced": [20, 50, 30] },
+    { "level": 4, "weekend": "Grand 2", "main": [25, 55, 20], "advanced": [15, 50, 35] },
+    { "level": 5, "weekend": "Weekly 7", "main": [25, 50, 25], "advanced": [10, 50, 40] },
+    { "level": 6, "weekend": "Grand 3", "main": [20, 50, 30], "advanced": [10, 45, 45] }
+  ],
+  "pyq_share": "About 20–25% of every paper is previous-year questions, tagged with year, session and date.",
+  "baseline": { "test": "Weekly Test 1", "date": "2026-11-15", "pattern": "main", "score": 155, "max": 300 }
+}

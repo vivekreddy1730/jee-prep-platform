@@ -1,0 +1,12 @@
+# Never upload local secrets, build output or dependencies (Vercel installs and builds itself)
+.env
+.env.local
+.env.*.local
+node_modules
+.next
+.next-prod
+tsconfig.tsbuildinfo
+/supabase/.temp
+/loadtest
+/tests
+/*.cmd

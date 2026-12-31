@@ -1,0 +1,22 @@
+[
+  {
+    "code": "SAMPLE-W1",
+    "name": "Sample Practice Test 1 – JEE Main",
+    "date": "2026-11-01",
+    "pattern": "main",
+    "score": 168,
+    "max_marks": 300,
+    "attempted": 56,
+    "total_questions": 75,
+    "correct": 45,
+    "wrong": 11,
+    "accuracy": 80.4,
+    "negative_marks": 11,
+    "by_subject": [
+      { "subject": "PHY", "score": 52, "max": 100, "correct": 14, "wrong": 4, "unattempted": 7, "accuracy": 77.8 },
+      { "subject": "CHE", "score": 56, "max": 100, "correct": 15, "wrong": 4, "unattempted": 6, "accuracy": 78.9 },
+      { "subject": "MAT", "score": 60, "max": 100, "correct": 16, "wrong": 3, "unattempted": 6, "accuracy": 84.2 }
+    ],
+    "note": "Synthetic sample baseline used for demo trend charts."
+  }
+]

@@ -1,0 +1,40 @@
+code,subject,name,class,weightage,priority,planned_hours,aliases
+P01,PHY,"Units, Dimensions & Measurements",11,Low,Must,4,Units and Measurements|Units & Dimensions|Units and Dimensions|Dimensions|Units
+P02,PHY,Motion in 1D & 2D Kinematics,11,Medium,Must,4,Kinematics|Motion in a Straight Line|Motion in a Plane|1D Motion|Projectile
+P03,PHY,Laws of Motion & Friction,11,High,Must,4,Laws of Motion|NLM|Friction
+P04,PHY,"Work, Power and Energy",11,High,Must,18,WPE|Work Energy|"Work, Energy and Power"
+P05,PHY,System of Particles & Rotational Motion,11,High,Must,24,Rotational Motion|Rotation|System of Particles|COM|Centre of Mass
+P06,PHY,Gravitation,11,Medium,Must,10.5,Gravity
+P07,PHY,Mechanical Properties of Solids,11,Low,Should,5,Solids|Elasticity
+P08,PHY,Mechanical Properties of Fluids,11,Medium,Must,13.5,Fluids|Fluid Mechanics|Hydrostatics
+P09,PHY,Thermal Properties & Heat Transfer,11,Medium,Must,8,Thermal Properties of Matter|Thermal Physics|Heat Transfer|Calorimetry
+P10,PHY,Thermodynamics & KTG,11,High,Must,8.5,Thermodynamics|KTG|Kinetic Theory of Gases|Kinetic Theory
+P11,PHY,Oscillations (Simple Harmonic Motion),11,Medium,Must,12,Oscillations|SHM|Simple Harmonic Motion
+P12,PHY,Waves & Sound,11,Medium,Must,12,Waves|Sound|Doppler
+C01,CHE,Mole Concept & Stoichiometry,11,Medium,Must,6,Mole Concept|Some Basic Concepts of Chemistry|Stoichiometry
+C02,CHE,Structure of Atom (Quantum Mechanical),11,High,Must,13.5,Structure of Atom|Quantum Atom|Atomic Structure
+C03,CHE,Classification of Elements & Periodicity,11,Medium,Must,6,Classification of Elements|Classification of Elements and Periodicity in Properties|Periodicity|Periodic Table|Periodic Properties
+C04,CHE,Chemical Bonding & Molecular Structure,11,High,Must,18,Chemical Bonding|Chemical Bonding and Molecular Structure|Bonding|VSEPR|MOT
+C05,CHE,States of Matter (Real Gases),11,Low,Stretch,4.5,States of Matter|Gaseous State|Gases|Real Gases
+C06,CHE,Chemical Thermodynamics & Thermochemistry,11,High,Must,14,Chemical Thermodynamics|Thermochemistry|Thermodynamics
+C07,CHE,Chemical & Ionic Equilibrium,11,High,Must,16.5,Equilibrium|Ionic Equilibrium|Chemical Equilibrium
+C08,CHE,Redox Reactions,11,Low,Should,4.5,Redox
+C09,CHE,Inorganic Blocks (s-Block & p-Block 13-14),11,Medium,Should,9,Inorganic Blocks|s-Block|p-Block|Hydrogen|Hydrogen and s-Block Elements
+C10,CHE,General Organic Chemistry (GOC),11,High,Must,18,GOC|General Organic Chemistry|Organic Basics|Isomerism
+C11,CHE,"Hydrocarbons (Alkanes, Alkenes, Alkynes, Benzene)",11,High,Must,15,Hydrocarbons|Alkanes|Alkenes|Alkynes|Aromatic
+M01,MAT,"Basic Mathematics, Sets & Relations",11,Low,Should,2.5,Sets|Basic Math|Basic Mathematics|Relations|Sets & Relations
+M02,MAT,"Functions (Injectivity, Surjectivity, Inverse)",11,High,Must,9,Functions|Relations and Functions|Relations & Functions
+M03,MAT,Trigonometric Functions & Equations,11,High,Must,13.5,Trigonometry|Trigonometric Functions|Trig|Trigonometric Equations
+M04,MAT,Inverse Trigonometric Functions,11,Medium,Must,,Inverse Trig|ITF|Inverse Trigonometry
+M05,MAT,Straight Lines & Pair of Lines,11,High,Must,4,Straight Lines|Straight Line|Pair of Lines|Lines
+M06,MAT,Circles & Family of Circles,11,High,Must,4,Circles|Circle|Conic Sections
+M07,MAT,Parabola,11,High,Must,3.5,Parabolas
+M08,MAT,Ellipse,11,High,Must,3.5,Ellipses
+M09,MAT,Hyperbola,11,Medium,Must,7.5,Hyperbolas
+M10,MAT,Complex Numbers,11,High,Must,12,Complex|Complex Number
+M11,MAT,Quadratic Equations & Inequalities,11,Medium,Must,7.5,Quadratic Equations|Quadratics|Inequalities
+M12,MAT,Sequences and Series,11,Medium,Must,9,Sequences & Series|Progressions|AP GP
+M13,MAT,Permutations and Combinations,11,High,Must,12,Permutations & Combinations|P&C|PnC
+M14,MAT,Binomial Theorem,11,Medium,Should,7.5,Binomial
+M15,MAT,Limits and Derivatives (Intro),11,Medium,Should,9,Limits and Derivatives|Limits|Derivatives
+M16,MAT,Statistics,11,Low,Should,2,Stats

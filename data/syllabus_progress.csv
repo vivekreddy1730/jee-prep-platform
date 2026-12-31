@@ -1,0 +1,7 @@
+chapter_code,status,needs_revision,note,as_of
+M01,completed,false,"Synthetic demo status: completed.",2026-11-01
+M02,in_progress,false,"Synthetic demo status: in progress.",2026-11-01
+C01,studied,true,"Synthetic demo status: schedule revision.",2026-11-01
+P01,completed,false,"Synthetic demo status: completed.",2026-11-01
+P02,studied,true,"Synthetic demo status: practice numericals.",2026-11-01
+P03,in_progress,false,"Synthetic demo status: in progress.",2026-11-01

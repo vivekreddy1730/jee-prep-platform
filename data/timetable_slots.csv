@@ -1,0 +1,24 @@
+﻿day_no,week_no,date,start,end,activity,subject,chapter_code,topic,details,target,remarks
+1,1,2026-11-02,06:00,07:30,study,PHY,P01,"Sample: Units & Measurements","Synthetic demo slot: theory notes and 10 practice questions",10 questions,Sample data
+1,1,2026-11-02,07:30,08:00,break,,,Break,"Short walk and hydration",Reset,Sample data
+1,1,2026-11-02,17:30,19:00,study,CHE,C01,"Sample: Mole Concept","Synthetic demo slot: stoichiometry examples",8 numericals,Sample data
+1,1,2026-11-02,19:15,20:15,study,MAT,M01,"Sample: Sets & Relations","Synthetic demo slot: concept review and exercises",10 problems,Sample data
+2,1,2026-11-03,06:00,07:30,study,PHY,P02,"Sample: Kinematics 1D","Synthetic demo slot: motion equations practice",10 problems,Sample data
+2,1,2026-11-03,07:30,08:00,break,,,Break,"Rest and stretch",Reset,Sample data
+2,1,2026-11-03,17:30,19:00,study,CHE,C01,"Sample: Concentration Terms","Synthetic demo slot: molarity and molality practice",8 numericals,Sample data
+2,1,2026-11-03,19:15,20:15,study,MAT,M02,"Sample: Functions","Synthetic demo slot: domain and range exercises",10 problems,Sample data
+3,1,2026-11-04,06:00,07:30,study,PHY,P02,"Sample: Projectile Motion","Synthetic demo slot: 2D motion problems",10 problems,Sample data
+3,1,2026-11-04,17:30,19:00,study,CHE,C02,"Sample: Atomic Structure","Synthetic demo slot: quantum numbers review",10 questions,Sample data
+3,1,2026-11-04,19:15,20:15,revision,,,Spaced Revision,"Synthetic demo slot: review Day 1 notes",Quick recap,Sample data
+4,1,2026-11-05,06:00,07:30,study,PHY,P03,"Sample: Laws of Motion","Synthetic demo slot: free-body diagrams",10 problems,Sample data
+4,1,2026-11-05,17:30,19:00,study,CHE,C02,"Sample: Orbital Shapes","Synthetic demo slot: conceptual practice",10 questions,Sample data
+4,1,2026-11-05,19:15,20:15,study,MAT,M02,"Sample: Composite Functions","Synthetic demo slot: practice set",10 problems,Sample data
+5,1,2026-11-06,06:00,07:30,study,PHY,P03,"Sample: Friction","Synthetic demo slot: standard problems",10 problems,Sample data
+5,1,2026-11-06,17:30,19:00,study,CHE,C03,"Sample: Periodic Trends","Synthetic demo slot: radii and ionization energy",10 questions,Sample data
+5,1,2026-11-06,19:15,20:15,study,MAT,M03,"Sample: Trigonometry","Synthetic demo slot: basic identities",10 problems,Sample data
+6,1,2026-11-07,06:00,07:30,revision,PHY,,"Sample: Physics Formula Review","Synthetic demo slot: revise Week 1 formulas",1 sheet,Sample data
+6,1,2026-11-07,17:30,19:00,buffer,,,Weekly Buffer,"Synthetic demo slot: clear sample practice doubts",All clear,Sample data
+6,1,2026-11-07,19:15,20:15,revision,CHE,,"Sample: Chemistry Formula Review","Synthetic demo slot: quick flashcards",1 sheet,Sample data
+7,1,2026-11-08,08:30,11:30,test,,,"Sample Weekly Test (Main Pattern)","Synthetic demo slot: 3-hour practice mock",Complete test,Sample data
+7,1,2026-11-08,13:30,15:00,revision,,,"Sample Test Analysis","Synthetic demo slot: review incorrect questions",Log errors,Sample data
+7,1,2026-11-08,15:30,17:00,revision,,,"Sample Weekly Planning","Synthetic demo slot: plan next week goals",Goals set,Sample data
