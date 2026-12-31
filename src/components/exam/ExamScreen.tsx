@@ -377,7 +377,7 @@ export function ExamScreen(props: Props) {
   const lowTime = remaining !== null && remaining <= 5 * 60_000;
   const unsynced = live && (s.seq > s.syncedSeq || s.pendingViolations.length > 0);
 
-  const needCam = live ? !!s.paper.webcamChecks : true; // the demo uses the camera too (nothing is saved)
+  const needCam = live ? !!s.paper.webcamChecks : false; // /demo does not require a camera; live exams still obey webcamChecks
   const camReady = !needCam || cam === "ready";
   const camEl = needCam ? <WebcamMonitor attemptId={attemptId} active={started && s.phase === "ready"} onStatus={setCam} practice={!live} /> : null;
   const organizerLabel = (

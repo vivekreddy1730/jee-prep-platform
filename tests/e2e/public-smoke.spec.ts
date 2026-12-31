@@ -8,10 +8,11 @@ test.describe("Public routes & demo exam E2E", () => {
   test("redirects unauthenticated / to /login with security headers", async ({ page }) => {
     const res = await page.goto("/");
     expect(res).not.toBeNull();
+    await page.waitForURL(/\/login/);
     expect(page.url()).toContain("/login");
-    await expect(page.getByRole("heading", { name: /JEE 2028/i })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Focused preparation for JEE Main & Advanced/i })).toBeVisible();
     await expect(page.getByLabel(/User ID/i)).toBeVisible();
-    await expect(page.getByLabel(/Password/i)).toBeVisible();
+    await expect(page.getByRole("textbox", { name: /^Password$/i })).toBeVisible();
     expect(res!.headers()["x-frame-options"]).toBe("DENY");
     expect(res!.headers()["x-content-type-options"]).toBe("nosniff");
     expect(res!.headers()["content-security-policy"]).toBeTruthy();
@@ -26,10 +27,13 @@ test.describe("Public routes & demo exam E2E", () => {
 
   test("completes the /demo NTA exam flow: start -> answer -> mark -> clear -> submit", async ({ page }) => {
     await page.goto("/demo");
-    await expect(page.getByRole("button", { name: /Start/i }).first()).toBeVisible();
+    await expect(page.getByText(/camera must be on/i)).toHaveCount(0);
+    const beginBtn = page.getByRole("button", { name: /Begin the test/i }).first();
+    await expect(beginBtn).toBeVisible();
+    await expect(beginBtn).toBeEnabled();
 
     // Start the demo exam.
-    await page.getByRole("button", { name: /Start/i }).first().click();
+    await beginBtn.click();
 
     // Q1 should appear; select an option and click Save & Next.
     const options = page.getByRole("radio");
